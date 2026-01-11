@@ -177,8 +177,8 @@ def get_history():
         return {"success": True, "data": history}, 200
     return {"success": True, "data": []}, 200
 
-@app.route("/stock-history/<int: product_id>")
-def det_history_by_id(product_id):
+@app.route("/stock-history/<int:product_id>")
+def get_history_by_id(product_id):
     logs = [log for log in history if log["product_id"] == product_id]
     if logs:
         return {"success": True, "data": logs}, 200
