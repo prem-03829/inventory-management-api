@@ -1,0 +1,40 @@
+{
+  "history": [
+    {
+      "id": 4,
+      "product_id": 1,
+      "previous_stock": 25,
+      "change": -5,
+      "current_stock": 20,
+      "reason": "Sold items",
+      "timestamp": "2026-01-06T16:45:00Z"
+    },
+    {
+      "id": 3,
+      "product_id": 2,
+      "previous_stock": 50,
+      "change": -5,
+      "current_stock": 45,
+      "reason": "Customer order",
+      "timestamp": "2026-01-06T10:20:00Z"
+    },
+    {
+      "id": 2,
+      "product_id": 3,
+      "previous_stock": 100,
+      "change": 20,
+      "current_stock": 120,
+      "reason": "New shipment arrived",
+      "timestamp": "2026-01-05T15:10:00Z"
+    },
+    {
+      "id": 1,
+      "product_id": 1,
+      "previous_stock": 30,
+      "change": -5,
+      "current_stock": 25,
+      "reason": "Initial sales",
+      "timestamp": "2026-01-04T12:00:00Z"
+    }
+  ]
+}

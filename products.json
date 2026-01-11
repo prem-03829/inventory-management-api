@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": 3,
+      "name": "USB-C Cable",
+      "stock": 120,
+      "created_at": "2026-01-05T09:30:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Wireless Mouse",
+      "stock": 45,
+      "created_at": "2026-01-04T14:10:00Z"
+    },
+    {
+      "id": 1,
+      "name": "Mechanical Keyboard",
+      "stock": 20,
+      "created_at": "2026-01-03T11:00:00Z"
+    }
+  ]
+}
